@@ -1,0 +1,11 @@
+# Files with passwords and keys: never commit them.
+# Copy them to the server by hand. The *.example.php files show what goes in them.
+settings/db_cred.php
+settings/paystack_cred.php
+settings/mail_cred.php
+
+# Database setup (contains the admin account)
+db/buzz.sql
+
+# Emails saved while testing locally (they contain password reset links)
+mail_outbox/
